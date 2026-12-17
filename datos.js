@@ -1,16 +1,16 @@
 // ═══════════════════════════════════════════════════════════════
 //  AGROVIP S.A. — DATOS DE MERCADO
 //  Actualizado automáticamente cada jueves por GitHub Actions
-//  Última actualización: 11 Dic 2026
+//  Última actualización: 17 Dic 2026
 //  ⚠ No editar manualmente — se sobreescribe cada jueves
 // ═══════════════════════════════════════════════════════════════
 
 const DATOS = {
 
   semana: {
-    numero:      50,
-    periodo:     "7–13 Dic 2026",
-    actualizado: "11 Dic 2026",
+    numero:      51,
+    periodo:     "14–20 Dic 2026",
+    actualizado: "17 Dic 2026",
 
     precio_productor:     0.0,
     precio_productor_ant: 0.0,
@@ -70,13 +70,13 @@ const DATOS = {
     nota: "Menor competencia estacional esta semana. Mejor posición para pitahaya en percha.",
 
     proyeccion: [
-      { sem: 51, periodo: "Sem 51", prod: 0.98, usda_la: 17.5, dir: "alza", razon: "Menor competencia estacional." },
-      { sem: 52, periodo: "Sem 52", prod: 0.98, usda_la: 17.5, dir: "estable", razon: "Mercado estable a corto plazo." }
+      { sem: 52, periodo: "Sem 52", prod: 0.98, usda_la: 17.5, dir: "alza", razon: "Menor competencia estacional." },
+      { sem: 53, periodo: "Sem 53", prod: 0.98, usda_la: 17.5, dir: "estable", razon: "Mercado estable a corto plazo." }
     ]
   },
 
   historial: [
-    { sem:50, periodo:"7–13 Dic 2026", prod:0.0, ny:36.0, la:17.5, tend:"incierta", comps:[], retail_avg:13.1 }
+    { sem:51, periodo:"14–20 Dic 2026", prod:0.0, ny:36.0, la:17.5, tend:"incierta", comps:[], retail_avg:13.1 }
   ],
 
   config: {
